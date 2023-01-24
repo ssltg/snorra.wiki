@@ -2,6 +2,8 @@
 
 It`s currently in Alpha State, so don't rely on the functionality and backup your progress often. (nothing is more frustrating then an evening of work for the trashbin). So I repeat "SAVE OFTEN".
 
+[Introduction Video](https://www.youtube.com/watch?v=tOjYgzyyzgc)
+
 To backup your current state you can use the button under the "Export" pane.
 
 The Page itself is intended to be self explaining, but here are some basics:
